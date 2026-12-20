@@ -27,6 +27,10 @@ android_app {
 
     use_embedded_native_libs: true,
 
+    kotlincflags: [
+        "-opt-in=androidx.compose.material3.ExperimentalMaterial3Api",
+    ],
+
     static_libs: [
         // DO NOT EDIT THIS SECTION MANUALLY
         "androidx.activity_activity-compose",
